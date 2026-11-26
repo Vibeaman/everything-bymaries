@@ -1,0 +1,14 @@
+# Request roadmap
+- [x] Verify direct /admin access opens secure sign-in; the same address is retained for deployment.
+- [x] Add shopper catalogue search and verify category filtering and empty results.
+- [x] Add saving and clearing product descriptions to the admin picture manager and verify storefront updates.
+- [x] Provide a separate /admin page with login only, without requesting an email address.
+- [x] Grant admin access to the verified owner's signed-in account and confirm picture and description controls are enabled.
+- [x] Add an admin dashboard for uploading and removing product pictures.
+- [x] Show saved picture changes throughout the shop and verify permissions with a temporary test account.
+- [x] Make TikTok and Facebook links accessible and safe in new tabs.
+- [x] Add footwear size selection and WhatsApp availability checks.
+- [x] List the owner's available sizes 38–46.
+- [x] Confirm supplier's UK labels for 38–46 and distinguish them from the standard UK scale.
+- [x] Explain EU versus UK footwear sizing and how shoppers can check fit.
+- [x] Verify social links and footwear ordering on desktop and mobile.
